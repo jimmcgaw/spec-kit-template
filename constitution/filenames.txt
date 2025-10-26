@@ -1,0 +1,6 @@
+01-governance-preamble.md
+02-architectural-principles.md
+03-security-and-privacy-principles.md
+04-operational-reliability-and-observability.md
+05-data-stewardship-and-lifecycle-management.md
+06-deployment-and-infrastructure-governance.md
